@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL Community - Overview</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Hub</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">LO</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link active">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link">Tasks</a></li>
+          <li><a href="community.html" class="nav-link">Community</a></li>
+          <li><a href="announcement.html" class="nav-link">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">WELCOME BACK,<br> ADMIN</h1>
+          <br><br>
+          <p class="page-sub">SYSTEM STATUS: OPTIMAL &nbsp;|&nbsp; LAST SYNC: 2 MINS AGO</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle" id="theme-toggle">Dark Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- STAT CARDS -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Today's Attendance(%)</span>
+            <span class="stat-icon">🧾</span>
+            <h2 class="stat-value">85%</h2>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Pending Tasks</span>
+            <span class="stat-icon">📋</span>
+            <h2 class="stat-value">12</h2>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Active Members</span>
+            <span class="stat-icon">👥</span>
+            <h2 class="stat-value">32</h2>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Next Meeting</span>
+            <span class="stat-icon">🕐</span>
+            <h2 class="stat-value">Today, 3PM</h2>
+          </div>
+        </section>
+
+        <!-- BOTTOM PANELS -->
+        <section class="panels-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Recent Attendance Activity</h3>
+              <a href="attendance.html" class="panel-link">View All →</a>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Member Name</th>
+                  <th>Meeting</th>
+                  <th>Timestamp</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Alexei Volkov</td>
+                  <td>Executors Meeting</td>
+                  <td>08:14 AM</td>
+                </tr>
+                <tr>
+                  <td>Sarah Jenkins</td>
+                  <td>Founders Meeting</td>
+                  <td>08:55 AM</td>
+                </tr>
+                <tr>
+                  <td>Marcus Thorne</td>
+                  <td>Creators Meeting</td>
+                  <td>08:30 AM</td>
+                </tr>
+                <tr>
+                  <td>Eseosa Lawrence</td>
+                  <td>Creatives Meeting</td>
+                  <td>08:15 AM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Tasks Needing Review</h3>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Member</th>
+                  <th>Task</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A. Samuel</td>
+                  <td>WebPage</td>
+                  <td><button class="action-btn">Review →</button></td>
+                </tr>
+                <tr>
+                  <td>J. Ozordi</td>
+                  <td>Manage restructuring</td>
+                  <td><button class="action-btn">Review →</button></td>
+                </tr>
+                <tr>
+                  <td>A. Eseohen</td>
+                  <td>Admin Dashboard</td>
+                  <td><button class="action-btn">Review →</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- COUNTDOWN TIMER WIDGET -->
+  <div class="panel countdown-widget">
+    <h3>Next Meeting</h3>
+    <p class="countdown-meeting-name">HSL COmmunity Meeting</p>
+    <p class="countdown-meeting-date">Today, 3:00 PM WAT</p>
+    <div class="countdown-display">
+      <div class="countdown-block">
+        <span class="countdown-num" id="countdown-hours">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <span class="countdown-sep">:</span>
+      <div class="countdown-block">
+        <span class="countdown-num" id="countdown-mins">00</span>
+        <span class="countdown-label">Mins</span>
+      </div>
+      <span class="countdown-sep">:</span>
+      <div class="countdown-block">
+        <span class="countdown-num" id="countdown-secs">00</span>
+        <span class="countdown-label">Secs</span>
+      </div>
+    </div>
+    <button class="btn-primary" style="width:100%;margin-top:1rem;">Join Meeting →</button>
+  </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- FLOATING INBOX -->
+<div class="inbox-wrapper">
+  <div class="chat-panel" id="chat-panel">
+    <div class="chat-header">
+      <span>Messages</span>
+      <button class="chat-close" onclick="toggleChat()">✕</button>
+    </div>
+    <div class="chat-select">
+      <select class="form-input">
+        <option>Select member...</option>
+        <option>Semi Johnson</option>
+        <option>Matthew James</option>
+        <option>Eseosa Dindu</option>
+        <option>David Young</option>
+      </select>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <p class="chat-empty">No messages yet. <br> Start a conversation.</p>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" class="form-input" id="chat-input" placeholder="Type a message...">
+      <button class="btn-primary" onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+  <button class="inbox-btn" onclick="toggleChat()" aria-label="Open messages">✉</button>
+</div>
+</body>
+</html>

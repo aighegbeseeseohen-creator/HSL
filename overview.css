@@ -1,0 +1,17 @@
+.topbar {
+  background: var(--topbar-bg);
+  padding: 1rem 1.5rem;
+  display: -moz-grid-line;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1f2937;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.topbar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}

@@ -1,0 +1,184 @@
+<!-- <div>
+        <span>
+        <h1>Total members: 173</h1>
+        <p>Over the last month, we have gained 10 new members.</p>
+        </span>
+        <div>
+        <span>
+            <h1>New Members: 24</h1>
+            <p>These are the members who joined in the last month.</p>
+        </span>
+        </div>        <span>
+            <h1>Active Members: 90</h1>
+            <p>These are the members who have been active in the last month.</p>
+        </span>
+    </div> -->
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL - Attendance</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Hub</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">JD</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link active">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link">Tasks</a></li>
+          <li><a href="community.html" class="nav-link">Community</a></li>
+          <li><a href="announcement.html" class="nav-link">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">MANAGE ATTENDANCE</h1>
+          <br><br>
+          <p class="page-sub">SYSTEM CONTROL &nbsp;/&nbsp; ACTIVE SESSION</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle">Light Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="attendance-grid">
+          <!-- LEFT: SET ATTENDANCE -->
+          <div class="panel">
+            <h3>Set Attendance</h3>
+            <div class="form-group">
+              <label>Select Meeting / Session</label>
+              <select class="form-input">
+                <option>Community Meeting</option>
+                <option>Sub-community Meeting</option>
+                <option>Restructing</option>
+              </select>
+            </div>
+            <div class="active-code-box">
+              <span class="code-label">Active Code</span>
+              <div class="code-display">
+                <span class="code-value">ABC123</span>
+              </div>
+              <button class="code-regenerate">↺ Regenerate Code</button>
+            </div>
+            <div class="time-row">
+              <div class="form-group">
+                <label>Window Start</label>
+                <input type="time" class="form-input" value="09:00">
+              </div>
+              <div class="form-group">
+                <label>Window End</label>
+                <input type="time" class="form-input" value="09:15">
+              </div>
+            </div>
+            <button class="btn-primary">ACTIVATE WINDOW ⚡</button>
+          </div>
+
+          <!-- RIGHT: STATS + TABLE -->
+          <div class="attendance-right">
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-label">Participation</span>
+                <h2 class="stat-value">84%</h2>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Present</span>
+                <h2 class="stat-value">24</h2>
+              </div>
+              <div class="stat-card danger">
+                <span class="stat-label">Absent</span>
+                <h2 class="stat-value danger-text">19</h2>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <div class="filter-row">
+                  <button class="filter-btn active">All Meetings</button>
+                  <input type="date" class="form-input">
+                  <input type="text" class="form-input" placeholder="Search members...">
+                </div>
+              </div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Member Name</th>
+                    <th>Meeting / Date</th>
+                    <th>Status</th>
+                    <th>Time Marked</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Lauretta Odion</td>
+                    <td>Creators Meeting<br><small>Apr 12, 2026</small></td>
+                    <td><span class="badge present">Present</span></td>
+                    <td>09:02 AM</td>
+                  </tr>
+                  <tr>
+                    <td>Samuel</td>
+                    <td>Creators Meeting<br><small>Jun 26, 2026</small></td>
+                    <td><span class="badge present">Present</span></td>
+                    <td>09:08 AM</td>
+                  </tr>
+                  <tr>
+                    <td>Christopher Johnson</td>
+                    <td>Founders meeting<br><small>Oct 12, 2022</small></td>
+                    <td><span class="badge absent">Absent</span></td>
+                    <td>-- : --</td>
+                  </tr>
+                  <tr>
+                    <td>David Young</td>
+                    <td>Executors meeting<br><small>Jan 1, 2026</small></td>
+                    <td><span class="badge present">Present</span></td>
+                    <td>09:14 AM</td>
+                  </tr>
+                  <tr>
+                    <td>Ahmadu Bello</td>
+                    <td>Creatives meeting<br><small>Oct 21, 2023</small></td>
+                    <td><span class="badge absent">Absent</span></td>
+                    <td>-- : --</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="table-footer">
+                <span>Showing 1-5 of 133</span>
+                <div>
+                  <button class="action-btn">Prev</button>
+                  <button class="action-btn">Next</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
+    

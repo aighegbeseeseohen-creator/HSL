@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL - Announcements</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Hub</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">LO</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link">Tasks</a></li>
+          <li><a href="community.html" class="nav-link">Community</a></li>
+          <li><a href="announcements.html" class="nav-link active">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">ANNOUNCEMENTS</h1>
+          <br><br>
+          <p class="page-sub">CREATE AND MANAGE ANNOUNCEMENTS</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle">Dark Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="announcements-grid">
+          <!-- LEFT: CREATE ANNOUNCEMENT -->
+          <div class="panel">
+            <h3 class="panel-title-accent">Create Announcement</h3>
+            <div class="form-group">
+              <label>Title</label>
+              <input type="text" class="form-input" placeholder="Announcement title...">
+            </div>
+            <div class="form-group">
+              <label>Target Audience</label>
+              <select class="form-input">
+                <option>All Members</option>
+                <option>Executives</option>
+                <option>Creatives</option>
+                <option>Creators</option>
+                <option>Founders</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea class="form-input" rows="5" placeholder="Write your announcement..."></textarea>
+            </div>
+            <div class="form-group">
+              <label>Schedule Date (optional)</label>
+              <input type="datetime-local" class="form-input">
+            </div>
+            <button class="btn-primary">PUBLISH ANNOUNCEMENT</button>
+          </div>
+
+          <!-- RIGHT: EXISTING ANNOUNCEMENTS -->
+          <div class="panel">
+            <h3>Published Announcements</h3>
+            <div class="announcement-item">
+              <div class="announcement-head">
+                <span class="schedule-badge conference">All Members</span>
+                <div>
+                  <button class="action-btn">Edit</button>
+                  <button class="action-btn danger">Delete</button>
+                </div>
+              </div>
+              <h4>Community Meeting</h4>
+              <p>All members are required to attend the Community meeting scheduled for Jun 26th at 3PM WAT.</p>
+              <small>Published: Jun 26, 2026</small>
+            </div>
+            <div class="announcement-item">
+              <div class="announcement-head">
+                <span class="schedule-badge meeting">Founders</span>
+                <div>
+                  <button class="action-btn">Edit</button>
+                  <button class="action-btn danger">Delete</button>
+                </div>
+              </div>
+              <h4>Founder's Class</h4>
+              <p>Founders should submit their plans by Oct 25th for review before the summit.</p>
+              <small>Published: Jun 21, 2026</small>
+            </div>
+            <div class="announcement-item">
+              <div class="announcement-head">
+                <span class="schedule-badge meeting">Creatives</span>
+                <div>
+                  <button class="action-btn">Edit</button>
+                  <button class="action-btn danger">Delete</button>
+                </div>
+              </div>
+              <h4>Restructuring Update</h4>
+              <p>Restructing guidelines have been uploaded to the shared drive. Please review before next meeting.</p>
+              <small>Published: Jun 26, 2026</small>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

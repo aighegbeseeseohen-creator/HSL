@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL - Profile</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Community</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">LO</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link">Tasks</a></li>
+          <li><a href="community.html" class="nav-link">Community</a></li>
+          <li><a href="announcement.html" class="nav-link">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link active">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">ADMIN PROFILE</h1>
+          <br><br>
+          <p class="page-sub">MANAGE YOUR ACCOUNT SETTINGS</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle">Dark Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="profile-grid">
+          <!-- UPDATE PROFILE -->
+          <div class="panel">
+            <h3 class="panel-title-accent">Update Profile</h3>
+            <div class="profile-avatar-row">
+              <div class="profile-avatar">LO</div>
+              <button class="action-btn">Change Photo</button>
+            </div>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" class="form-input" value="Lauretta Odion">
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" class="form-input" value="lauretta.odion@hsl.com">
+            </div>
+            <div class="form-group">
+              <label>Role</label>
+              <input type="text" class="form-input" value="Creator" disabled>
+            </div>
+            <div class="form-group">
+              <label>Bio</label>
+              <textarea class="form-input" placeholder="Tell us about yourself..."></textarea>
+            </div>
+            <button class="btn-primary">SAVE CHANGES</button>
+          </div>
+
+          <!-- CHANGE PASSWORD -->
+          <div class="panel">
+            <h3 class="panel-title-accent">Change Password</h3>
+            <div class="form-group">
+              <label>Current Password</label>
+              <input type="password" class="form-input" placeholder="Enter current password">
+            </div>
+            <div class="form-group">
+              <label>New Password</label>
+              <input type="password" class="form-input" placeholder="Enter new password">
+            </div>
+            <div class="form-group">
+              <label>Confirm New Password</label>
+              <input type="password" class="form-input" placeholder="Confirm new password">
+            </div>
+            <button class="btn-primary">UPDATE PASSWORD</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

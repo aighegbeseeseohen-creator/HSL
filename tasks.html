@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL - Tasks</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Community</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">LO</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link active">Tasks</a></li>
+          <li><a href="community.html" class="nav-link">Community</a></li>
+          <li><a href="announcement.html" class="nav-link">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">TASK MANAGEMENT</h1>
+          <br><br>
+          <p class="page-sub">ASSIGN AND TRACK TASKS</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle">Dark Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="tasks-grid">
+          <!-- LEFT: ASSIGN TASK FORM -->
+          <div class="panel">
+            <h3 class="panel-title-accent">Assign A New Task</h3>
+            <div class="form-group">
+              <label>Task Name</label>
+              <input type="text" class="form-input" placeholder="e.g. Pitch Deck Draft">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Startup</label>
+                <select class="form-input">
+                  <option>Select...</option>
+                  <option>Executors Team</option>
+                  <option>Creators Team</option>
+                  <option>Founders Team</option>
+                  <option>Creatives Team</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Assign To</label>
+                <select class="form-input">
+                  <option>Member...</option>
+                  <option>Micheal</option>
+                  <option>Dindu</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Deadline</label>
+              <input type="date" class="form-input">
+            </div>
+            <div class="form-group">
+              <label>Description</label>
+              <textarea class="form-input" placeholder="Task requirements..."></textarea>
+            </div>
+            <button class="btn-primary">ASSIGN TASK</button>
+          </div>
+
+          <!-- RIGHT: ALL TASKS TABLE -->
+          <div class="panel">
+            <h3>All Tasks</h3>
+            <div class="tab-row">
+              <button class="tab-btn active">Pending</button>
+              <button class="tab-btn">Submitted</button>
+              <button class="tab-btn">Overdue</button>
+              <button class="tab-btn">Approved</button>
+              <button class="tab-btn">Cancelled</button>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Task</th>
+                  <th>Assigned To</th>
+                  <th>Deadline</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CyberSecurity V2<br><small>ID: TSK-001</small></td>
+                  <td>Micheal<br><small>Creators Team</small></td>
+                  <td>24.06.26</td>
+                  <td><span class="badge cancelled">Cancelled</span></td>
+                  <td><button class="action-btn">Details →</button></td>
+                </tr>
+                <tr>
+                  <td>Frontend - Login Page V2<br><small>ID: TSK-003</small></td>
+                  <td>Dindu<br><small>Executors Team</small></td>
+                  <td>25.06.26</td>
+                  <td><span class="badge pending">Pending</span></td>
+                  <td><button class="action-btn">View →</button></td>
+                </tr>
+                <tr>
+                  <td>Marketing Assets V2<br><small>ID: TSK-024</small></td>
+                  <td>Joy<br><small>Founders Team</small></td>
+                  <td>25.06.26</td>
+                  <td><span class="badge submitted">Submitted</span></td>
+                  <td><button class="action-btn">Review →</button></td>
+                </tr>
+                <tr>
+                  <td>Content V2<br><small>ID: TSK-015</small></td>
+                  <td>Grace<br><small>Team Alpha</small></td>
+                  <td class="overdue-text">01.10.23</td>
+                  <td><span class="badge overdue">Overdue</span></td>
+                  <td><button class="action-btn">Nudge →</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

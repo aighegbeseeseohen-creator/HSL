@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HSL - Community</title>
+  <link rel="stylesheet" href="hsl.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">HSL Community</span>
+      </div>
+      <div class="admin-info">
+        <span class="admin-avatar">LO</span>
+        <div>
+          <span class="admin-name">Lauretta Odion</span>
+          <span class="admin-role">Creator</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="attendance.html" class="nav-link">Attendance</a></li>
+          <li><a href="tasks.html" class="nav-link">Tasks</a></li>
+          <li><a href="community.html" class="nav-link active">Community</a></li>
+          <li><a href="announcement.html" class="nav-link">Announcements</a></li>
+          <li><a href="members.html" class="nav-link">Members</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="help.html" class="nav-link">Help</a>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 class="page-title">COMMUNITY MANAGEMENT</h1>
+          <br><br>
+          <p class="page-sub">MANAGE ROLES AND SCHEDULE EVENTS</p>
+        </div>
+        <br>
+        <div class="topbar-right">
+          <button class="icon-btn" aria-label="Notifications">🔔</button>
+          <button class="icon-btn" aria-label="Grid">⊞</button>
+          <button class="theme-toggle">Dark Mode</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- ROLE ASSIGNMENT -->
+        <section class="panel" style="margin-bottom: 1.5rem;">
+          <h3>Assign Role to Member</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Select Member</label>
+              <select class="form-input">
+                <option>Select member...</option>
+                <option>Lauretta Odion</option>
+                <option>Matthew Jake</option>
+                <option>Eseosa Dindu</option>
+                <option>David Young</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Assign Role</label>
+              <select class="form-input">
+                <option>Select role...</option>
+                <option>Co-Executive</option>
+                <option>Co-Creative</option>
+                <option>Co-Creator</option>
+                <option>Co-Founder</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Community</label>
+              <select class="form-input">
+                <option>Select community...</option>
+                <option>Executor</option>
+                <option>Creator</option>
+                <option>Founder</option>
+                <option>Creative</option>
+              </select>
+            </div>
+            <button class="btn-primary" style="align-self: flex-end;">Assign Role</button>
+          </div>
+        </section>
+
+        <section class="community-grid">
+          <!-- LEFT: SCHEDULE EVENT -->
+          <div class="panel">
+            <h3>Schedule Event</h3>
+            <div class="form-group">
+              <label>Event Title</label>
+              <input type="text" class="form-input" placeholder="e.g. Q3 Builder Summit">
+            </div>
+            <div class="form-group">
+              <label>Event Type</label>
+              <div class="radio-row">
+                <label class="radio-label">
+                  <input type="radio" name="event-type" value="meeting" checked> Meeting
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="event-type" value="conference"> Conference
+                </label>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date</label>
+                <input type="date" class="form-input">
+              </div>
+              <div class="form-group">
+                <label>Time</label>
+                <input type="time" class="form-input">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Venue / Link</label>
+              <input type="text" class="form-input" placeholder="Main Hall A or Zoom Link">
+            </div>
+            <div class="form-group">
+              <label>Description</label>
+              <textarea class="form-input" placeholder="Brief details about the event..."></textarea>
+            </div>
+            <button class="btn-primary">PUBLISH TO CALENDAR →</button>
+          </div>
+
+          <!-- RIGHT: UPCOMING SCHEDULE -->
+          <div class="panel">
+            <h3>Upcoming Schedule</h3>
+            <div class="schedule-item">
+              <span class="schedule-badge conference">Conference</span>
+              <div class="schedule-actions">
+                <button class="action-btn">Edit</button>
+                <button class="action-btn danger">Cancel</button>
+              </div>
+              <h4>Annual Founders Meeting</h4>
+              <p>• Jun 24, 2026 &nbsp; • 3:00 PM WAT &nbsp; • Community Office</p>
+            </div>
+            <div class="schedule-item">
+              <span class="schedule-badge meeting">Meeting</span>
+              <div class="schedule-actions">
+                <button class="action-btn">Edit</button>
+                <button class="action-btn danger">Cancel</button>
+              </div>
+              <h4>Creators Meeting</h4>
+              <p>• Jun 23, 2026 &nbsp; • 2:00 PM WAT &nbsp; • Virtual (Zoom)</p>
+            </div>
+            <div class="schedule-item cancelled-item">
+              <span class="schedule-badge meeting">Meeting</span>
+              <span class="cancelled-label">Cancelled</span>
+              <h4 class="cancelled-title">Mentor Sync: Tech Stack</h4>
+              <p>• Jun 20, 2026 &nbsp; • 10:00 AM WAT &nbsp; • HSL Conference room</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
